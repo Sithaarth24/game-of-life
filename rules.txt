@@ -1,0 +1,9 @@
+Rules:
+
+1. any cell with fewer than 2 neighbours, dies
+2. any cell with more than 3 neighbours, dies
+3. any dead cell with exactly 3 neightbours, comes to life
+
+--> die: (s == 'l' && (n < 2 || n > 3))
+--> come to life: (s == 'd' && n == 3)
+--> stay the same: (s == 'l' && (n in {2,3})) || (s == 'd' && n != 3)
