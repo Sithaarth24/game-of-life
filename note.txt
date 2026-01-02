@@ -1,0 +1,5 @@
+dust:
+  -> doesn't handle manual diff, uses delta api
+  -> users manually select what folders need to be tracked and synced
+  -> drive-ids are retrieved from the selection and is used as roots,
+    -> this api: 
